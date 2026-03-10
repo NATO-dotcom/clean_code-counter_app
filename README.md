@@ -1,6 +1,6 @@
 # sign_screen
 
-A new Flutter project.
+A new Flutter project. Clean code in flutter
 
 ## Getting Started
 
